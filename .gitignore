@@ -1,0 +1,4 @@
+*.o
+*.snowflake
+*.vscode
+vscode/
